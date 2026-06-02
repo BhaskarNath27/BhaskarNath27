@@ -1,6 +1,6 @@
 # 💫 Hi 👋, I'm Bhaskar Nath
 
-🎓 6th Semester Engineering Student  
+🎓 7th Semester Engineering Student  
 💻 Competitive Programmer | DSA Enthusiast  
 ☁️ Cloud & DevOps Learner  
 🚀 Focused on Product-Based Company Placements  
